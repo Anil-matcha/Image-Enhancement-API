@@ -6,6 +6,7 @@ Compare image super-resolution and background-removal workflows through Muapi’
 
 ## Related Projects
 
+- [Image Enhancement API on Hugging Face](https://huggingface.co/Muapi/Image-Enhancement-API)
 - [Awesome AI Image Models](https://github.com/Anil-matcha/awesome-ai-image-models) — image-model discovery and comparisons.
 - [Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI) — curated open generative-AI tools.
 - [LoRA Trainer API examples](https://github.com/Anil-matcha/LoRA-Trainer-API) — related image-model customization workflows.
